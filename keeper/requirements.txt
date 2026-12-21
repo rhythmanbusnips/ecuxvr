@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+lighter-sdk @ git+https://github.com/elliottech/lighter-python.git
+web3>=7.0
+eth-account>=0.13
+requests>=2.31
+python-dotenv>=1.0
+pytest>=8.0
